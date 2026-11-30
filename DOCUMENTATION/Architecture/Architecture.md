@@ -15,7 +15,7 @@ The C++ side covers the physics arithmetic. Everything else lives in scenes and 
 
 ## Extension registration
 
-The extension is registered at scene initialization by `src/register_types.cpp`, which exposes `Player` to Godot. Build details are on [Building](../Building/Building.md) page.
+The extension is registered at scene initialization by `src/register_types.cpp`, which exposes `Player` to Godot. Build details are on the [Building](../Building/Building.md) page.
 
 ## Level transitions
 
