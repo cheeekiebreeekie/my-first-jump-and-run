@@ -1,13 +1,22 @@
 # Changelog
-## [v0.2.3] - 01.10.2026
+## [v1.0.0] - 30.11.2026
 
 ### Added
-* Pause Menu scaling
-* Pause Menu Buttons: Save, Load, Settings
-* Debug Text Scaling
-* Debug Text toggle (F3)
+* Save and load from the pause menu, storing the level, position, velocity, material, and ability state in `save/save1.json`
+* Controls menu in the pause menu for rebinding keys and mouse buttons, with an animated transition from the pause menu
+* Developer documentation in `DOCUMENTATION/`
+
 ### Changed
-* LICENES changes
-* Pause Menu restructuring
+* Pause menu moved from the player's camera into the main scene
+* "Settings" button replaced by "Controls"
+* Load transitions use a shorter fade (0.1 s), normal transitions keep 2.4 s
+* Double jump and stomp recharge on a 0.1 s floor check
+* Save folder ignored by git
+* README updated
+
 ### Fixed
-* removed/simplified redundant calculations in camera_2d.gd
+* Abilities restore correctly after load
+* Ability labels return to full opacity when available
+* Saves and loads work in exported builds
+* Save directory created before writing
+* Null pointer when no fluid area is found
