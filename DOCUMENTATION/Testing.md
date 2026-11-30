@@ -1,4 +1,4 @@
-[Main Page](../My_First_Jump_And_Run.md)
+[Main Page](My_First_Jump_And_Run.md)
 
 # Testing
 
