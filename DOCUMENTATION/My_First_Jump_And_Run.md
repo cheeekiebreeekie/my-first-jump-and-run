@@ -9,9 +9,10 @@ Developer documentation for *My First Jump And Run*, a 2D platformer built in Go
 
 - [Building](Building/Building.md)
 - [Architecture](Architecture/Architecture.md)
--
-
+- [Launcher](Launcher/Launcher.md)
+- [Changelogs](Changelogs.md)
 - [Troubleshooting](Troubleshooting/Troubleshooting.md)
+- [Testing](Troubleshooting/Testing.md)
 
 ## Requirements
 
